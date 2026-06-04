@@ -1,2 +1,2 @@
 # SPACESCAPE
-A space escape game.
+A space escape game
