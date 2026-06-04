@@ -90,7 +90,7 @@ def draw_cube():
     glVertex3f(-0.5, -0.5, 0.5)
     glEnd()
 
-
+#arka plan çizim fonksiyonu
 def draw_background(texture_id):
     glDisable(GL_DEPTH_TEST)
     glEnable(GL_TEXTURE_2D)
@@ -161,7 +161,7 @@ def spawn_object():
     x = random.uniform(-10, 10)
     y = 0.8
     z = -100
-    tip = random.choices([0, 1, 2, 3], weights=[40, 40, 5, 15], k=1)[0]
+    tip = random.choices([0, 1, 2, 3], weights=[41, 39, 5, 15], k=1)[0]
     #weightler = 0: asteroid, 1: star, 2: nadir taş, 3: kara delik
     objects.append([x, y, z, tip])
 
